@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOFINIL | توفينيل – عالم من الحلاوة</title>
+<meta name="description" content="توفينيل LOVE CANDY: تشكيلة متنوعة من التوفي والحلويات ونكهات الفواكه. تصفح المنتجات واطلبها مباشرة عبر واتساب.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOFINIL | توفينيل – عالم من الحلاوة">
+<meta property="og:description" content="توفينيل... لأن للحلاوة حكاية! تصفح المنتجات واطلب عبر واتساب.">
+<meta property="og:image" content="assorted-toffee.jpg">
+<meta name="theme-color" content="#4b1d7a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#4b1d7a;--navy2:#2e0f4f;--green:#b85c00;--red:#d62828;--bg:#faf6ff;--ink:#231635;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Cairo,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;overflow-x:hidden}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.wrap{max-width:1150px;margin:auto;padding:0 18px}
+section{padding:70px 0}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:900;color:var(--navy);margin-bottom:10px;line-height:1.4}
+.sub{color:#5e4d78;max-width:640px;margin-bottom:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:50px;font-weight:800;font-size:1rem;background:var(--green);color:#fff;transition:.25s;box-shadow:0 8px 20px rgba(184,92,0,.3)}
+.btn:hover{transform:translateY(-3px)}
+.btn.red{background:var(--red);box-shadow:0 8px 20px rgba(214,40,40,.3)}
+.btn.navy{background:var(--navy);box-shadow:0 8px 20px rgba(75,29,122,.3)}
+.btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:none}
+.btn.sm{padding:8px 16px;font-size:.9rem}
+.logo{font-weight:900;font-size:1.8rem;color:#fff;-webkit-text-stroke:5px var(--navy);paint-order:stroke fill;letter-spacing:-1px;font-family:Cairo,sans-serif;line-height:1}
+/* nav */
+nav{position:fixed;top:0;inset-inline:0;z-index:50;background:rgba(75,29,122,.97);box-shadow:0 4px 20px rgba(0,0,0,.2)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+nav .logo{-webkit-text-stroke:0;color:#fff;font-size:1.6rem}
+.links{display:flex;gap:4px}
+.links a{color:#fff;padding:8px 12px;border-radius:30px;font-weight:600;font-size:.95rem}
+.links a:hover{background:rgba(255,255,255,.15)}
+.nr{display:flex;gap:8px;align-items:center}
+.ib{background:rgba(255,255,255,.15);color:#fff;border-radius:50%;width:42px;height:42px;font-size:1.2rem;position:relative}
+.cnt{position:absolute;top:-4px;inset-inline-start:-4px;background:var(--red);color:#fff;font-size:.75rem;min-width:20px;height:20px;border-radius:10px;line-height:20px;font-weight:800}
+#burger{display:none}
+/* hero */
+#home{padding:100px 0 60px;background:radial-gradient(circle at 80% 20%,#7b3fc4,var(--navy) 55%,var(--navy2));color:#fff;overflow:hidden}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.tag{display:inline-block;background:var(--red);padding:4px 16px;border-radius:30px;font-weight:800;margin-bottom:14px}
+.hero h1{font-size:clamp(2rem,5.5vw,3.6rem);font-weight:900;line-height:1.35;margin:10px 0}
+.hero h3{font-weight:600;color:#e4d3ff;font-size:1.2rem;margin-bottom:10px}
+.hero p{color:#efe4ff;max-width:560px;margin-bottom:24px}
+.hero .logo{font-size:3.4rem}
+.hb{display:flex;flex-wrap:wrap;gap:10px}
+.hv{position:relative}
+.hv .main{border-radius:28px;border:6px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.4);transform:rotate(-3deg);animation:fl 5s ease-in-out infinite}
+.hv .heart{position:absolute;width:42%;bottom:-24px;inset-inline-start:-14px;border-radius:50%;background:#fff;border:5px solid #fff;box-shadow:0 14px 30px rgba(0,0,0,.35);animation:fl 4s ease-in-out infinite reverse}
+@keyframes fl{50%{translate:0 -12px}}
+/* about */
+.about{background:#fff;border-radius:28px;padding:40px;box-shadow:0 10px 40px rgba(75,29,122,.08);border-inline-start:8px solid var(--green)}
+.about p{margin-bottom:12px;max-width:760px}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.cat{background:#fff;border-radius:var(--r);padding:22px 12px;text-align:center;font-weight:800;color:var(--navy);box-shadow:0 6px 20px rgba(75,29,122,.08);transition:.25s;border-bottom:4px solid var(--green)}
+.cat:nth-child(2n){border-color:var(--red)}
+.cat:hover{transform:translateY(-5px);background:var(--navy);color:#fff}
+/* shop */
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.tools input{flex:1;min-width:200px;padding:12px 20px;border-radius:50px;border:2px solid #e0d3f0;font:inherit;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{padding:8px 16px;border-radius:30px;background:#fff;color:var(--navy);font-weight:700;border:2px solid #e0d3f0}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 8px 30px rgba(75,29,122,.1);transition:.3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(75,29,122,.18)}
+.pimg{position:relative;aspect-ratio:1/1;background:linear-gradient(135deg,var(--navy),#9b5de5);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;text-align:center;cursor:pointer;overflow:hidden}
+.pimg span{font-size:.95rem;padding:10px}
+.pimg b{display:block;font-size:1.8rem}
+.pimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff;transition:.4s}
+.card:hover .pimg img{transform:scale(1.06)}
+.cb{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{color:var(--navy);font-size:1.15rem;line-height:1.5}
+.cb small{color:#7a6a93;direction:ltr;text-align:right}
+.pr{color:var(--green);font-weight:800}
+.ca{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.empty{padding:40px;text-align:center;color:#7a6a93;background:#fff;border-radius:var(--r);grid-column:1/-1}
+/* wholesale */
+#wholesale{background:linear-gradient(135deg,var(--green),#8f4400);color:#fff}
+#wholesale h2{color:#fff}
+#wholesale .sub{color:#fff0dd}
+.wb{display:flex;flex-wrap:wrap;gap:12px}
+#wholesale .btn{background:#fff;color:var(--navy);box-shadow:none}
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.w{background:#fff;padding:24px;border-radius:var(--r);box-shadow:0 6px 20px rgba(75,29,122,.08);border-top:5px solid var(--red)}
+.w:nth-child(2n){border-color:var(--green)}
+.w i{font-style:normal;font-size:2rem;display:block}
+.w b{color:var(--navy)}
+/* gallery */
+.gal{columns:3 220px;column-gap:14px}
+.gal img{width:100%;margin-bottom:14px;border-radius:16px;cursor:zoom-in;transition:.3s;box-shadow:0 6px 20px rgba(75,29,122,.15)}
+.gal img:hover{transform:scale(1.03)}
+/* contact */
+#contact{background:var(--navy);color:#fff;text-align:center}
+#contact h2{color:#fff}
+.ph{font-size:2.2rem;font-weight:900;direction:ltr;margin:10px 0 20px}
+.cbt{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+footer{background:var(--navy2);color:#d9c9ee;text-align:center;padding:34px 18px}
+footer .logo{font-size:2.2rem;margin-bottom:8px;-webkit-text-stroke:0}
+.fl{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:14px 0}
+.fl a:hover{color:#fff}
+/* overlays */
+.ov{position:fixed;inset:0;background:rgba(46,15,79,.65);z-index:80;display:none;align-items:center;justify-content:center;padding:14px}
+.ov.on{display:flex}
+.dlg{background:#fff;border-radius:24px;max-width:560px;width:100%;max-height:92vh;overflow:auto;padding:22px;position:relative;animation:pop .25s}
+@keyframes pop{from{scale:.9;opacity:0}}
+.x{position:sticky;top:0;float:inline-start;background:#f1eafa;border-radius:50%;width:38px;height:38px;font-size:1.1rem;z-index:2}
+.dlg img.big{border-radius:18px;margin:10px 0;width:100%}
+.dlg h3{color:var(--navy);margin:6px 0}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(420px,100%);background:#fff;z-index:90;display:flex;flex-direction:column;translate:-105% 0;transition:.3s;box-shadow:0 0 40px rgba(0,0,0,.3)}
+html[dir=rtl] .drawer{translate:105% 0}
+.drawer.on{translate:0 0!important}
+.dh{padding:16px;background:var(--navy);color:#fff;display:flex;justify-content:space-between;align-items:center;font-weight:800}
+.di{flex:1;overflow:auto;padding:14px}
+.it{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #eadff5;align-items:center}
+.it img{width:62px;height:62px;border-radius:12px;object-fit:cover;background:var(--navy)}
+.it .nm{flex:1;font-weight:700;color:var(--navy);font-size:.95rem;line-height:1.4}
+.q{display:flex;align-items:center;gap:6px;margin-top:4px}
+.q button{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800}
+.q .del{background:var(--red)}
+.df{padding:16px;border-top:1px solid #eadff5}
+.row{display:flex;justify-content:space-between;margin-bottom:8px;font-weight:700}
+label{display:block;font-weight:700;margin:10px 0 4px;color:var(--navy);font-size:.92rem}
+input,select,textarea{width:100%;padding:11px 14px;border:2px solid #e0d3f0;border-radius:12px;font:inherit}
+input.bad,textarea.bad{border-color:var(--red)}
+.err{color:var(--red);font-size:.85rem;min-height:1px}
+.sum{background:var(--bg);border-radius:14px;padding:12px;margin:14px 0;font-size:.92rem}
+.toast{position:fixed;bottom:22px;left:50%;translate:-50% 90px;background:var(--green);color:#fff;padding:12px 24px;border-radius:50px;font-weight:800;z-index:120;transition:.35s;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.on{translate:-50% 0}
+.rv{opacity:0;translate:0 24px;transition:.6s}
+.rv.in{opacity:1;translate:0 0}
+.wa{position:fixed;bottom:20px;inset-inline-end:18px;z-index:40;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;font-size:1.7rem;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.5)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hv{max-width:380px;margin:20px auto 30px}.links{display:none;position:absolute;top:62px;inset-inline:0;background:var(--navy);flex-direction:column;padding:12px}.links.on{display:flex}#burger{display:block}.about{padding:24px}section{padding:50px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;translate:0 0}}
+</style>
+</head>
+<body>
+<nav>
+ <div class="wrap">
+  <a href="#home" class="logo" aria-label="TOFINIL">Tofinil</a>
+  <div class="links" id="links">
+   <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#products">منتجاتنا</a><a href="#shop">المتجر</a><a href="#wholesale">تجار الجملة</a><a href="#contact">تواصل معنا</a>
+  </div>
+  <div class="nr">
+   <button class="ib" id="cartBtn" aria-label="سلة المشتريات">🛒<span class="cnt" id="cnt">0</span></button>
+   <button class="ib" id="burger" aria-label="القائمة">☰</button>
+  </div>
+ </div>
+</nav>
+
+<header id="home">
+ <div class="wrap hero">
+  <div>
+   <div class="logo">Tofinil</div>
+   <span class="tag">LOVE CANDY</span>
+   <h1>توفينيل... لأن للحلاوة حكاية!</h1>
+   <h3>عالم من النكهات والتنوع، نصنع لحظات مليانة حلاوة ومتعة مع كل قطعة.</h3>
+   <p>اكتشف تشكيلة توفينيل المتنوعة من التوفي والحلويات ونكهات الفواكه، واستمتع بعالم يجمع بين المذاق المميز والتنوع الذي يناسب مختلف الأذواق.</p>
+   <div class="hb">
+    <a class="btn red" href="#shop">تسوق الآن</a>
+    <a class="btn ghost" href="#products">اكتشف منتجاتنا</a>
+    <a class="btn" href="#contact">تواصل معنا</a>
+   </div>
+  </div>
+  <div class="hv">
+   <img class="main" src="assorted-toffee.jpg" alt="عبوة توفي نيل المشكل" fetchpriority="high" onerror="this.remove()">
+   <img class="heart" src="heart-candy.jpg" alt="توفينيل حلوى القلوب LOVE CANDY" onerror="this.remove()">
+  </div>
+ </div>
+</header>
+
+<section id="about"><div class="wrap">
+ <div class="about rv">
+  <h2>حكايتنا تبدأ من الحلاوة</h2>
+  <p>في توفينيل، نؤمن أن الحلوى أكثر من مجرد مذاق، إنها تفاصيل صغيرة تصنع لحظات جميلة وتجمع الناس حول طعم يحبه الجميع.</p>
+  <p>نقدم مجموعة متنوعة من منتجات الحلويات والتوفي والملبس، لنمنح عملاءنا اختيارات متعددة ونكهات تناسب مختلف الأذواق.</p>
+  <p><b>توفينيل... حلاوة تستحق أن تُشارك.</b></p>
+ </div>
+</div></section>
+
+<section id="products"><div class="wrap">
+ <h2>منتجاتنا</h2><p class="sub">اختر القسم الذي يعجبك وانتقل مباشرة إلى المتجر.</p>
+ <div class="cats" id="cats"></div>
+</div></section>
+
+<section id="shop" style="background:#f1e8fb"><div class="wrap">
+ <h2>المتجر</h2><p class="sub">أضف منتجاتك إلى السلة وأرسل الطلب عبر واتساب. الأسعار تُؤكَّد من فريق المبيعات.</p>
+ <div class="tools"><input id="q" type="search" placeholder="ابحث عن منتج بالاسم..." aria-label="بحث"></div>
+ <div class="chips" id="chips"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="wholesale"><div class="wrap">
+ <h2>كن شريكًا في نجاح توفينيل</h2>
+ <p class="sub">نرحب بالتعاون مع تجار الجملة والموزعين وأصحاب المحلات ومنافذ البيع، ونسعى إلى بناء شراكات تجارية ناجحة تفتح آفاقًا جديدة للنمو والتوسع.</p>
+ <div class="wb">
+  <button class="btn" data-wa="مرحبًا شركة توفينيل ❤️%0Aأرغب في الاستفسار عن أسعار الجملة.">استفسر عن أسعار الجملة</button>
+  <button class="btn" data-wa="مرحبًا شركة توفينيل ❤️%0Aأرغب في طلب تعاون تجاري كموزع / صاحب منفذ بيع.">طلب التعاون التجاري</button>
+  <button class="btn" data-wa="مرحبًا شركة توفينيل ❤️%0Aأرغب في التواصل مع قسم المبيعات.">تواصل مع قسم المبيعات</button>
+ </div>
+</div></section>
+
+<section id="why"><div class="wrap">
+ <h2>ما الذي يجعل توفينيل اختيارًا مميزًا؟</h2><div style="height:20px"></div>
+ <div class="why">
+  <div class="w rv"><i>🍬</i><b>تنوع في المنتجات</b></div>
+  <div class="w rv"><i>💝</i><b>اختيارات متعددة لعشاق الحلويات</b></div>
+  <div class="w rv"><i>🍓</i><b>نكهات تناسب مختلف الأذواق</b></div>
+  <div class="w rv"><i>📦</i><b>عبوات ومنتجات متنوعة</b></div>
+  <div class="w rv"><i>🛍️</i><b>تجربة تسوق سهلة</b></div>
+  <div class="w rv"><i>💬</i><b>سهولة التواصل وطلب المنتجات</b></div>
+ </div>
+</div></section>
+
+<section id="gallery" style="background:#fff"><div class="wrap">
+ <h2>معرض الصور</h2><p class="sub">اضغط على أي صورة لتكبيرها.</p>
+ <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2>تواصل معنا</h2>
+ <p>للطلبات والاستفسارات (اتصال وواتساب)</p>
+ <div class="ph" id="phTxt"></div>
+ <div class="cbt">
+  <a class="btn red" id="callBtn">📞 اتصل الآن</a>
+  <button class="btn" data-wa="مرحبًا شركة توفينيل ❤️%0Aأرغب في مراسلتكم.">راسلنا عبر واتساب</button>
+  <button class="btn ghost" data-wa="مرحبًا شركة توفينيل ❤️%0Aأرغب في الاستفسار عن المنتجات.">استفسر عن المنتجات</button>
+ </div>
+</div></section>
+
+<footer>
+ <div class="logo">Tofinil</div>
+ <div><b>TOFINIL – LOVE CANDY</b></div>
+ <div>كل قطعة لها مذاق... وكل لحظة تستحق الحلاوة.</div>
+ <div class="fl"><a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#shop">المتجر</a><a href="#wholesale">تجار الجملة</a><a href="#gallery">المعرض</a><a href="#contact">تواصل معنا</a></div>
+ <div dir="ltr" id="ftPh"></div>
+ <div dir="ltr" style="margin-top:10px">© 2026 TOFINIL. All Rights Reserved.</div><div dir="ltr" style="opacity:.45;font-size:.7rem">v4</div>
+</footer>
+
+<a class="wa" data-wa="مرحبًا شركة توفينيل ❤️" href="#" aria-label="واتساب">💬</a>
+<div class="ov" id="ov"><div class="dlg" id="dlg"></div></div>
+<div class="drawer" id="drawer"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== إعدادات قابلة للتعديل من هنا ===== */
+const CFG={phone:"01150811325",wa:"201150811325"};
+/* لإضافة سعر: غيّر price:null إلى رقم مثل price:25 */
+const PRODUCTS=[
+ {id:1,name:"توفينيل حلوى القلوب",en:"TOFINIL Heart Open Candy",cat:"المنتجات المتنوعة",img:"heart-candy.jpg",price:null,desc:"قلوب من الحلاوة بنكهات الفواكه والزهور، تجربة مميزة تضيف لمسة من المرح لكل لحظة."},
+ {id:3,name:"توفي نيل بالكريمة",en:"SILLA TOFINIL Toffee Rich With Cream",cat:"التوفي بالكريمة",img:"cream-toffee.jpg",price:null,desc:"استمتع بمذاق التوفي الغني بالكريمة، قطعة حلوى تجمع بين المذاق اللذيذ ومتعة كل قضمة."},
+ {id:4,name:"توفي نيل المشكل",en:"TOFINIL Assorted Toffee",cat:"التوفي",img:"assorted-toffee.jpg",price:null,desc:"تشكيلة متنوعة من قطع التوفي بألوان ونكهات متعددة."},
+ {id:5,name:"توفي نيل بالحليب",en:"TOFINIL MILK",cat:"التوفي",img:"",price:null,desc:"توفي بالحليب من توفينيل. (الصورة قريبًا)"},
+ {id:6,name:"توفي نيل بالشوكولاتة",en:"TOFINIL CHOCOLATE",cat:"التوفي بالشوكولاتة",img:"choco-toffee.jpg",price:null,desc:"توفي بنكهة الشوكولاتة من توفينيل."},
+ {id:7,name:"توفينيل الفواكه",en:"TOFINIL FRUIT",cat:"حلوى الفواكه",img:"",price:null,desc:"حلوى فواكه من توفينيل. (الصورة قريبًا)"}
+];
+const CATS=["التوفي","التوفي بالكريمة","التوفي بالشوكولاتة","حلوى الفواكه","الملبس","المنتجات المتنوعة"];
+const GAL=[["heart-candy","توفينيل حلوى القلوب"],["cream-toffee","توفي نيل بالكريمة"],["choco-toffee","توفي نيل بالشوكولاتة"],["assorted-toffee","توفي نيل المشكل"],["product-collection","تشكيلة حلوى توفينيل"]];
+const $=s=>document.querySelector(s);
+const tel=CFG.phone.replace(/^0/,"+20");
+let cart={},cat="الكل",term="";
+/* ---- السلة ---- */
+try{const s=JSON.parse(localStorage.getItem("tofinil_cart")||"{}");for(const k in s){const q=parseInt(s[k]);if(PRODUCTS.some(p=>p.id==k)&&q>0)cart[k]=Math.min(q,999)}}catch(e){cart={}}
+const save=()=>{try{localStorage.setItem("tofinil_cart",JSON.stringify(cart))}catch(e){}};
+const P=id=>PRODUCTS.find(p=>p.id==id);
+const count=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+function priced(){const it=Object.keys(cart).map(k=>P(k));return it.length&&it.every(p=>p.price!=null)}
+function total(){return Object.keys(cart).reduce((a,k)=>a+(P(k).price||0)*cart[k],0)}
+function add(id,n=1){cart[id]=Math.min((cart[id]||0)+n,999);upd();toast("تمت الإضافة إلى السلة ✓")}
+function chg(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];upd()}
+function rem(id){delete cart[id];upd()}
+function upd(){save();$("#cnt").textContent=count();if($("#drawer").classList.contains("on"))drawCart()}
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),1800)}
+const money=n=>n.toLocaleString("ar-EG")+" ج.م";
+const priceTxt=p=>p.price!=null?money(p.price):"السعر عند الاستفسار";
+const pimg=(p,c="")=>`<div class="pimg ${c}"><span><b>Tofinil</b>الصورة قريبًا</span>${p.img?`<img src="${p.img}" alt="${p.name} - ${p.en}" loading="lazy" onerror="this.remove()">`:""}</div>`;
+/* ---- المتجر ---- */
+function drawCats(){$("#cats").innerHTML=CATS.map(c=>`<button class="cat rv" data-c="${c}">${c}</button>`).join("");
+ $("#chips").innerHTML=["الكل",...CATS].map(c=>`<button class="chip ${c==cat?"on":""}" data-c="${c}">${c}</button>`).join("")}
+function drawGrid(){
+ const l=PRODUCTS.filter(p=>(cat=="الكل"||p.cat==cat)&&(p.name+" "+p.en).toLowerCase().includes(term));
+ $("#grid").innerHTML=l.length?l.map(p=>`<article class="card rv"><div onclick="openP(${p.id})">${pimg(p)}</div><div class="cb"><h3>${p.name}</h3><small>${p.en}</small><div class="pr">${priceTxt(p)}</div><div class="ca"><button class="btn sm" onclick="add(${p.id})">أضف للسلة</button><button class="btn ghost sm" onclick="openP(${p.id})">التفاصيل</button></div></div></article>`).join(""):`<div class="empty">${term?"لا توجد نتائج مطابقة لبحثك.":"منتجات هذا القسم قريبًا. تواصل معنا للاستفسار."}</div>`;
+ reveal()}
+function setCat(c){cat=c;drawCats();drawGrid();bindCats()}
+function bindCats(){document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{setCat(b.dataset.c);if(b.classList.contains("cat"))$("#shop").scrollIntoView()})}
+$("#q").oninput=e=>{term=e.target.value.trim().toLowerCase();drawGrid()};
+/* ---- النوافذ ---- */
+function dlg(h){$("#dlg").innerHTML=`<button class="x" onclick="closeD()" aria-label="إغلاق">✕</button>`+h;$("#ov").classList.add("on")}
+function closeD(){$("#ov").classList.remove("on")}
+$("#ov").onclick=e=>{if(e.target.id=="ov")closeD()};
+let dq=1;
+function openP(id){const p=P(id);dq=1;dlg(`${pimg(p).replace('class="pimg ','class="pimg big ')}<h3>${p.name}</h3><small dir="ltr">${p.en}</small><p>${p.desc}</p><div class="pr">${priceTxt(p)}</div><div class="q" style="margin:12px 0"><button onclick="dqty(-1)">−</button><b id="dq">1</b><button onclick="dqty(1)">+</button></div><button class="btn" onclick="add(${p.id},dq);closeD()">أضف إلى السلة</button>`)}
+function dqty(d){dq=Math.max(1,Math.min(99,dq+d));$("#dq").textContent=dq}
+function lightbox(s,a){dlg(`<img class="big" src="${s}" alt="${a}"><p style="text-align:center;font-weight:700">${a}</p>`)}
+function drawCart(){
+ const k=Object.keys(cart);
+ $("#drawer").innerHTML=`<div class="dh"><span>🛒 سلة المشتريات (${count()})</span><button class="ib" onclick="closeCart()" aria-label="إغلاق">✕</button></div><div class="di">${k.length?k.map(i=>{const p=P(i);return `<div class="it">${p.img?`<img src="${p.img}" alt="${p.name}">`:`<img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">`}<div class="nm">${p.name}<div class="q"><button onclick="chg(${p.id},-1)">−</button><b>${cart[i]}</b><button onclick="chg(${p.id},1)">+</button><button class="del" onclick="rem(${p.id})" aria-label="حذف">🗑</button></div><div class="pr">${p.price!=null?money(p.price*cart[i]):"السعر عند الاستفسار"}</div></div></div>`}).join(""):`<div class="empty">سلتك فارغة. أضف منتجاتك من المتجر.</div>`}</div><div class="df"><div class="row"><span>عدد القطع</span><span>${count()}</span></div><div class="row"><span>الإجمالي</span><span>${k.length?(priced()?money(total()):"يُؤكَّد من الشركة"):"—"}</span></div><button class="btn red" style="width:100%" onclick="checkout()" ${k.length?"":"disabled"}>إتمام الطلب</button></div>`}
+function openCart(){drawCart();$("#drawer").classList.add("on")}
+function closeCart(){$("#drawer").classList.remove("on")}
+$("#cartBtn").onclick=openCart;
+/* ---- إتمام الطلب ---- */
+function checkout(){
+ if(!Object.keys(cart).length){toast("السلة فارغة");return}
+ closeCart();
+ const f=(id,l,t="text",ph="")=>`<label for="${id}">${l}</label><input id="${id}" type="${t}" placeholder="${ph}" maxlength="150"><div class="err" id="e_${id}"></div>`;
+ dlg(`<h3>إتمام الطلب</h3>${f("fn","الاسم *")}${f("fp","رقم الهاتف *","tel","01xxxxxxxxx")}${f("fg","المحافظة *")}${f("fc","المدينة أو المنطقة *")}<label for="fa">العنوان بالتفصيل *</label><textarea id="fa" rows="2" maxlength="300"></textarea><div class="err" id="e_fa"></div><label for="fo">ملاحظات إضافية</label><textarea id="fo" rows="2" maxlength="300"></textarea>
+ <div class="sum"><b>ملخص الطلب</b>${Object.keys(cart).map(i=>`<div class="row" style="font-weight:600"><span>${P(i).name} × ${cart[i]}</span><span>${P(i).price!=null?money(P(i).price*cart[i]):"السعر عند الاستفسار"}</span></div>`).join("")}<div class="row"><span>الإجمالي</span><span>${priced()?money(total()):"تحتاج تأكيد من الشركة"}</span></div></div>
+ <button class="btn" style="width:100%" onclick="send()">تأكيد الطلب عبر واتساب</button><p style="font-size:.8rem;color:#7a6a93;margin-top:8px">سيتم فتح واتساب برسالة جاهزة تُرسلها للشركة. لا يوجد دفع إلكتروني.</p>`)}
+function send(){
+ const v=id=>$("#"+id).value.trim();let ok=true;
+ const chk=(id,c,m)=>{const bad=!c(v(id));$("#"+id).classList.toggle("bad",bad);$("#e_"+id).textContent=bad?m:"";if(bad)ok=false};
+ chk("fn",s=>s.length>=3,"اكتب اسمك بالكامل");
+ chk("fp",s=>/^(\+?20)?0?1[0125]\d{8}$/.test(s.replace(/[\s-]/g,"")),"اكتب رقم موبايل مصري صحيح");
+ chk("fg",s=>s.length>=2,"اكتب المحافظة");
+ chk("fc",s=>s.length>=2,"اكتب المدينة أو المنطقة");
+ chk("fa",s=>s.length>=8,"اكتب العنوان بالتفصيل");
+ if(!ok||!Object.keys(cart).length)return;
+ const lines=Object.keys(cart).map(i=>`${P(i).name} - الكمية: ${cart[i]}`).join("\n\n");
+ const msg=`مرحبًا شركة توفينيل ❤️\n\nأرغب في تقديم طلب جديد.\n\nبيانات العميل:\nالاسم: ${v("fn")}\nرقم الهاتف: ${v("fp")}\nالمحافظة: ${v("fg")}\nالمنطقة: ${v("fc")}\nالعنوان: ${v("fa")}\n\nتفاصيل الطلب:\n\n${lines}\n\nإجمالي المنتجات: ${count()}\n\nإجمالي السعر: ${priced()?money(total()):"يحتاج تأكيد من الشركة (السعر عند الاستفسار)"}\n\nملاحظات: ${v("fo")||"لا يوجد"}\n\nبرجاء تأكيد الطلب وتوضيح تفاصيل التوصيل.\n\nشكرًا لكم.`;
+ openWA(encodeURIComponent(msg),true);
+}
+function openWA(enc,raw){const u=`https://wa.me/${CFG.wa}?text=${raw?enc:enc}`;const w=window.open(u,"_blank","noopener");if(!w)location.href=u}
+/* ---- ربط عام ---- */
+document.querySelectorAll("[data-wa]").forEach(b=>b.onclick=e=>{e.preventDefault();openWA(encodeURIComponent(decodeURIComponent(b.dataset.wa)),true)});
+$("#callBtn").href="tel:"+tel;$("#phTxt").textContent=CFG.phone;$("#ftPh").textContent="📞 "+CFG.phone+" | WhatsApp";
+$("#gal").innerHTML=GAL.map(g=>`<img src="${g[0]}.jpg" alt="${g[1]}" loading="lazy" onclick="lightbox(this.src,this.alt)" onerror="this.remove()">`).join("");
+$("#burger").onclick=()=>$("#links").classList.toggle("on");
+$("#links").onclick=()=>$("#links").classList.remove("on");
+document.addEventListener("keydown",e=>{if(e.key=="Escape"){closeD();closeCart()}});
+let io;function reveal(){if(!("IntersectionObserver"in window)){document.querySelectorAll(".rv").forEach(e=>e.classList.add("in"));return}
+ io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+ document.querySelectorAll(".rv:not(.in)").forEach(e=>io.observe(e))}
+drawCats();drawGrid();bindCats();upd();reveal();
+</script>
+</body>
+</html>
